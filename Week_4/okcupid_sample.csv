@@ -1,0 +1,501 @@
+user_id,age,sex,orientation,status,height_in,income,body_type,diet,drinks,smokes,education,job,city,last_online,sign,languages,n_languages,has_kids,likes_dogs,likes_cats,bio_words
+1001,26,m,straight,single,70.0,20000.0,average,anything,socially,no,high school,other,Martinez,2012-06-30 00:14:00,sagittarius,english,1,,,,33
+1002,37,m,gay,single,70.0,,athletic,,socially,no,,other,San Francisco,2012-05-20 09:23:00,libra,english,1,,True,False,170
+1003,30,m,straight,single,65.0,,fit,anything,socially,no,masters,science / tech / engineering,San Francisco,2012-06-30 11:59:00,gemini,english; chinese; spanish,3,False,True,True,71
+1004,26,m,straight,single,69.0,,average,anything,socially,yes,bachelors,computer / hardware / software,Berkeley,2012-06-30 09:08:00,gemini,english; persian,2,,True,False,63
+1005,33,m,straight,single,66.0,,average,anything,often,no,bachelors,entertainment / media,San Francisco,2012-06-30 01:41:00,,english; japanese,2,False,False,True,233
+1006,29,f,straight,single,68.0,,average,anything,socially,no,masters,medicine / health,San Francisco,2012-06-29 20:20:00,leo,english; spanish,2,False,True,True,220
+1007,37,m,straight,single,70.0,,average,,not at all,no,masters,education / academia,Berkeley,2012-02-27 13:26:00,,english; french; spanish,3,,,,108
+1008,25,m,gay,single,75.0,,fit,anything,socially,when drinking,professional,law / legal services,San Francisco,2012-06-29 21:10:00,sagittarius,english; french,2,False,True,True,94
+1009,34,m,straight,single,74.0,,fit,,socially,no,masters,banking / financial / real estate,Walnut Creek,2011-10-24 23:40:00,,english; spanish,2,,,,100
+1010,37,m,straight,available,67.0,,a little extra,,socially,no,,artistic / musical / writer,San Francisco,2012-03-14 00:54:00,leo,english,1,,,,95
+1011,27,f,straight,single,69.0,,curvy,anything,socially,no,bachelors,medicine / health,San Francisco,2012-06-29 20:09:00,aquarius,english,1,False,True,False,0
+1012,30,m,straight,single,74.0,,fit,anything,socially,no,,computer / hardware / software,San Francisco,2012-06-30 01:02:00,,english,1,False,True,True,167
+1013,27,m,straight,single,75.0,,athletic,anything,socially,no,bachelors,other,Berkeley,2012-06-29 07:49:00,,english; farsi; spanish; japanese,4,,True,True,241
+1014,45,m,straight,single,70.0,,average,anything,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-26 12:59:00,cancer,english,1,,True,True,385
+1015,32,m,straight,single,70.0,,thin,,often,yes,two-year college,banking / financial / real estate,San Francisco,2012-06-02 03:39:00,leo,english; spanish,2,False,,,0
+1016,32,m,straight,single,75.0,,athletic,anything,socially,trying to quit,bachelors,science / tech / engineering,San Francisco,2012-06-28 15:15:00,taurus,english; urdu; hindi; other,4,False,True,True,34
+1017,25,m,straight,single,72.0,,average,,socially,no,masters,student,San Francisco,2012-06-14 15:14:00,capricorn,english,1,False,True,True,119
+1018,46,f,gay,single,66.0,,curvy,,socially,no,masters,other,San Francisco,2012-06-19 06:37:00,cancer,english,1,False,,,145
+1019,35,f,straight,single,63.0,,curvy,,rarely,no,professional,law / legal services,San Francisco,2012-06-23 21:26:00,taurus,english; french,2,,True,False,147
+1020,30,m,straight,single,73.0,,fit,anything,socially,no,masters,sales / marketing / biz dev,Stanford,2012-01-31 03:51:00,,english; spanish; french; japanese,4,False,,,17
+1021,46,f,straight,single,65.0,,athletic,vegetarian,rarely,no,bachelors,medicine / health,San Anselmo,2012-06-29 22:41:00,taurus,english; hebrew; spanish,3,True,False,True,132
+1022,27,f,straight,single,61.0,,skinny,vegetarian,socially,no,bachelors,science / tech / engineering,San Francisco,2012-06-29 22:15:00,aquarius,english; hindi,2,,,,64
+1023,26,m,straight,single,73.0,,athletic,anything,socially,,bachelors,sales / marketing / biz dev,San Francisco,2012-06-24 13:46:00,leo,english; italian,2,,True,True,69
+1024,23,f,straight,single,62.0,1000000.0,,,,,,,San Francisco,2012-06-30 23:52:00,,english,1,,,,0
+1025,32,m,straight,single,75.0,,average,,socially,no,high school,computer / hardware / software,Oakland,2012-06-29 21:15:00,cancer,english,1,,,,136
+1026,29,f,straight,single,66.0,,thin,vegetarian,socially,sometimes,masters,retired,San Francisco,2012-06-30 17:52:00,taurus,english; chinese,2,,,,1
+1027,24,m,straight,single,74.0,,athletic,anything,socially,no,bachelors,,San Francisco,2012-06-30 00:28:00,sagittarius,english,1,,,,58
+1028,52,m,straight,single,72.0,,average,anything,socially,no,bachelors,executive / management,Palo Alto,2012-06-26 20:56:00,cancer,english; spanish,2,,True,True,45
+1029,39,m,straight,single,71.0,,fit,other,socially,no,professional,entertainment / media,San Francisco,2012-06-29 16:58:00,virgo,english,1,,,,544
+1030,40,m,straight,available,69.0,,a little extra,,socially,no,bachelors,computer / hardware / software,Oakland,2012-06-30 19:59:00,,english; french; hebrew,3,,True,True,201
+1031,28,m,gay,single,70.0,,,,socially,no,bachelors,other,San Francisco,2012-06-29 19:29:00,aries,english,1,False,True,False,142
+1032,30,m,straight,single,72.0,,athletic,,socially,no,bachelors,,San Francisco,2012-06-08 23:06:00,aries,english,1,,,,26
+1033,35,f,bisexual,single,63.0,,,,socially,sometimes,,computer / hardware / software,San Francisco,2012-06-28 12:54:00,virgo,english; german,2,,True,False,9
+1034,41,f,gay,seeing someone,68.0,,athletic,,socially,no,,medicine / health,Pleasant Hill,2012-06-28 13:57:00,leo,english,1,,True,True,105
+1035,33,m,straight,single,69.0,,athletic,anything,often,no,bachelors,computer / hardware / software,San Francisco,2012-06-29 03:37:00,sagittarius,english,1,False,,,7
+1036,31,f,straight,single,62.0,,curvy,anything,socially,no,bachelors,entertainment / media,San Francisco,2012-06-17 20:35:00,virgo,english; tagalog,2,False,True,False,35
+1037,41,m,straight,single,69.0,,fit,anything,socially,no,bachelors,sales / marketing / biz dev,Walnut Creek,2012-06-29 19:31:00,aquarius,english; german; french,3,False,True,False,305
+1038,22,f,straight,single,65.0,150000.0,thin,vegetarian,socially,no,bachelors,other,Oakland,2012-06-04 19:46:00,,english,1,,,,12
+1039,28,m,straight,single,72.0,,fit,anything,socially,no,bachelors,computer / hardware / software,South San Francisco,2012-06-30 18:20:00,aries,english; spanish; urdu,3,False,,,180
+1040,27,f,straight,single,70.0,,athletic,,socially,no,bachelors,executive / management,San Francisco,2012-06-29 17:42:00,taurus,english,1,,True,False,108
+1041,27,f,straight,single,67.0,1000000.0,used up,anything,rarely,no,professional,student,San Francisco,2012-07-01 01:32:00,cancer,english,1,False,,,315
+1042,39,m,straight,single,65.0,,fit,anything,often,no,bachelors,,San Francisco,2012-06-30 00:16:00,,english; french,2,,True,True,3
+1043,31,m,straight,single,79.0,60000.0,fit,other,often,no,bachelors,science / tech / engineering,San Rafael,2012-06-30 14:53:00,cancer,english; spanish,2,False,True,True,163
+1044,35,m,straight,single,61.0,,athletic,anything,socially,no,,unemployed,Hayward,2011-07-21 15:13:00,capricorn,english; hindi,2,,,,32
+1045,31,m,straight,single,68.0,,average,,socially,no,masters,,Walnut Creek,2012-07-01 00:37:00,,english,1,False,False,True,125
+1046,25,m,straight,single,70.0,,fit,anything,socially,no,bachelors,banking / financial / real estate,San Francisco,2012-06-29 14:35:00,scorpio,english; greek,2,False,,,86
+1047,33,m,straight,single,69.0,,average,anything,socially,no,,medicine / health,Palo Alto,2012-06-30 22:31:00,pisces,english; spanish,2,False,True,False,43
+1048,34,m,straight,single,72.0,,athletic,other,socially,,bachelors,science / tech / engineering,Redwood City,2011-09-30 17:18:00,pisces,english; russian; spanish,3,,True,True,7
+1049,59,m,straight,single,67.0,,average,,rarely,no,high school,other,San Francisco,2012-06-30 21:59:00,cancer,english,1,True,True,True,79
+1050,24,m,straight,single,76.0,,a little extra,vegetarian,socially,no,masters,artistic / musical / writer,San Francisco,2012-06-28 16:47:00,taurus,english; spanish; japanese,3,False,True,True,159
+1051,40,f,straight,single,64.0,50000.0,fit,anything,not at all,no,bachelors,education / academia,San Rafael,2012-06-30 23:30:00,leo,english; spanish,2,False,True,True,36
+1052,38,f,straight,single,64.0,,,,socially,no,professional,,San Francisco,2012-06-29 04:18:00,,english; spanish; french,3,,True,True,167
+1053,29,m,straight,single,73.0,30000.0,fit,anything,rarely,no,bachelors,entertainment / media,Albany,2012-07-01 02:34:00,scorpio,english,1,False,True,True,0
+1054,37,m,straight,available,70.0,60000.0,a little extra,anything,socially,no,bachelors,executive / management,Oakland,2012-06-29 18:35:00,aries,english; german,2,,True,True,150
+1055,26,m,straight,single,69.0,,skinny,anything,often,sometimes,bachelors,entertainment / media,San Francisco,2012-06-27 16:51:00,virgo,english; french,2,,True,True,32
+1056,42,f,straight,single,65.0,,curvy,,socially,no,bachelors,artistic / musical / writer,San Francisco,2012-06-29 13:54:00,aquarius,english; dutch,2,,True,True,189
+1057,31,m,straight,single,70.0,,fit,other,socially,no,,,San Francisco,2012-06-30 02:19:00,cancer,english; japanese; german,3,False,True,True,49
+1058,32,m,straight,single,68.0,,athletic,anything,socially,sometimes,bachelors,computer / hardware / software,San Francisco,2012-06-30 01:26:00,leo,english; turkish,2,False,,,37
+1059,32,m,straight,single,68.0,,fit,anything,socially,no,bachelors,artistic / musical / writer,San Francisco,2012-07-01 00:44:00,taurus,english; spanish,2,,True,True,92
+1060,28,m,straight,single,71.0,,athletic,anything,rarely,no,bachelors,sales / marketing / biz dev,Pleasant Hill,2012-06-11 09:44:00,sagittarius,english,1,,True,False,165
+1061,37,m,straight,available,73.0,,a little extra,anything,socially,no,,entertainment / media,Belmont,2012-05-02 06:24:00,aries,english,1,False,True,True,136
+1062,24,m,straight,single,71.0,,thin,anything,rarely,no,two-year college,computer / hardware / software,Novato,2012-06-30 10:44:00,pisces,english,1,False,True,False,42
+1063,30,m,gay,single,72.0,,athletic,anything,socially,,bachelors,entertainment / media,San Francisco,2012-06-29 15:00:00,libra,english; spanish,2,,,,90
+1064,47,f,straight,single,61.0,,fit,,socially,no,,medicine / health,Novato,2012-06-30 14:47:00,virgo,english; spanish,2,True,False,True,192
+1065,29,m,straight,single,74.0,,average,anything,socially,no,phd,sales / marketing / biz dev,San Francisco,2012-07-01 00:38:00,,english; russian,2,False,True,True,74
+1066,32,m,straight,single,70.0,,fit,anything,socially,trying to quit,bachelors,artistic / musical / writer,Berkeley,2012-06-29 11:08:00,gemini,english; french; dutch,3,,True,False,49
+1067,23,f,straight,seeing someone,62.0,,full figured,,socially,when drinking,bachelors,student,San Francisco,2012-06-14 05:43:00,cancer,english; russian; hebrew; ukrainian; german,5,,True,True,619
+1068,27,m,straight,single,64.0,20000.0,average,,not at all,no,high school,artistic / musical / writer,San Francisco,2012-06-22 15:07:00,capricorn,english,1,,True,False,23
+1069,36,f,straight,single,60.0,,a little extra,,socially,no,bachelors,medicine / health,San Francisco,2011-08-19 18:00:00,,english,1,,,,112
+1070,36,m,straight,single,71.0,,fit,vegetarian,socially,no,masters,computer / hardware / software,San Francisco,2012-06-30 22:57:00,aquarius,english; french; german,3,False,,,92
+1071,31,m,gay,single,74.0,,fit,,often,no,bachelors,,San Francisco,2012-07-01 01:25:00,sagittarius,english,1,,,,115
+1072,27,m,straight,single,68.0,,fit,anything,socially,,bachelors,,San Francisco,2012-06-22 16:56:00,capricorn,english; spanish,2,,,,199
+1073,31,m,straight,single,67.0,,a little extra,anything,socially,no,bachelors,artistic / musical / writer,Daly City,2012-06-28 08:18:00,pisces,english,1,,,,0
+1074,25,m,straight,single,69.0,70000.0,fit,,socially,no,bachelors,banking / financial / real estate,San Bruno,2012-06-11 20:20:00,,english; chinese,2,,,,237
+1075,42,m,straight,single,72.0,,fit,,socially,no,two-year college,other,San Francisco,2012-06-21 16:38:00,aquarius,english,1,,True,True,122
+1076,23,f,straight,single,66.0,20000.0,curvy,anything,socially,yes,,hospitality / travel,San Bruno,2012-05-15 21:42:00,aries,english,1,False,True,True,272
+1077,35,f,gay,single,63.0,,athletic,vegetarian,socially,no,bachelors,medicine / health,San Francisco,2012-06-30 14:23:00,gemini,english,1,False,False,True,122
+1078,32,f,straight,single,66.0,,average,vegetarian,socially,when drinking,masters,medicine / health,Oakland,2012-06-21 23:20:00,aquarius,english; spanish,2,False,True,True,20
+1079,30,m,straight,single,70.0,50000.0,average,anything,socially,no,masters,entertainment / media,Mountain View,2012-07-01 02:15:00,,english,1,False,True,True,20
+1080,25,m,straight,single,75.0,,average,,socially,,bachelors,computer / hardware / software,San Francisco,2012-06-29 23:35:00,libra,english,1,,,,67
+1081,29,m,straight,single,71.0,,athletic,,rarely,no,bachelors,medicine / health,San Francisco,2012-06-30 06:31:00,sagittarius,english; chinese,2,,True,False,108
+1082,36,m,straight,single,70.0,,average,,socially,no,bachelors,science / tech / engineering,San Mateo,2012-06-29 07:21:00,gemini,english,1,,True,True,93
+1083,31,m,straight,single,66.0,,skinny,,socially,yes,,transportation,Benicia,2012-05-10 19:48:00,cancer,english,1,True,True,False,51
+1084,24,m,straight,single,71.0,150000.0,average,anything,socially,no,bachelors,computer / hardware / software,San Francisco,2012-06-17 20:11:00,leo,english; french; danish; hebrew,4,False,,,13
+1085,38,m,gay,single,68.0,,fit,,not at all,no,,hospitality / travel,San Francisco,2012-06-29 08:50:00,virgo,english,1,,,,43
+1086,35,m,straight,single,74.0,,thin,,socially,no,masters,computer / hardware / software,San Francisco,2012-07-01 01:44:00,taurus,english,1,,,,100
+1087,39,f,bisexual,single,67.0,,curvy,,socially,when drinking,masters,computer / hardware / software,Berkeley,2012-04-10 00:38:00,sagittarius,english; french,2,,True,True,132
+1088,40,f,straight,single,62.0,,average,anything,socially,no,bachelors,banking / financial / real estate,Burlingame,2012-06-27 04:16:00,leo,english; romanian; french,3,True,False,True,0
+1089,33,f,straight,single,67.0,,thin,anything,socially,no,bachelors,,San Francisco,2012-06-19 19:23:00,gemini,english; chinese,2,,,,65
+1090,36,f,straight,single,67.0,,athletic,,often,no,masters,,Sausalito,2012-06-26 20:58:00,sagittarius,english,1,,,,77
+1091,23,f,gay,single,66.0,,athletic,anything,often,,bachelors,,San Francisco,2012-06-30 20:32:00,virgo,english,1,False,True,False,92
+1092,22,f,straight,single,65.0,,thin,,socially,no,,student,Berkeley,2012-01-30 16:22:00,,english,1,False,,,9
+1093,41,m,straight,seeing someone,68.0,,athletic,,socially,no,bachelors,other,San Francisco,2012-04-23 21:09:00,libra,english; german; spanish; italian,4,,True,True,111
+1094,19,f,gay,single,62.0,,average,anything,socially,yes,bachelors,student,Berkeley,2012-03-15 23:01:00,sagittarius,english; latin,2,,True,True,134
+1095,29,f,straight,single,64.0,,fit,,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-05-17 08:29:00,leo,english; french; farsi,3,,,,122
+1096,28,f,straight,seeing someone,64.0,40000.0,,,socially,no,bachelors,,El Cerrito,2012-06-02 12:28:00,virgo,english; tagalog; spanish,3,,True,False,117
+1097,50,f,straight,single,68.0,,fit,,socially,no,bachelors,medicine / health,San Francisco,2012-06-29 20:23:00,capricorn,english; french; spanish,3,True,,,304
+1098,24,m,straight,single,72.0,,fit,,socially,sometimes,bachelors,,San Francisco,2012-06-29 09:04:00,,english,1,,True,True,15
+1099,34,m,straight,single,72.0,,average,anything,not at all,no,bachelors,computer / hardware / software,San Francisco,2012-07-01 00:51:00,capricorn,english; spanish; c++; lisp,4,,True,False,111
+1100,27,f,straight,available,67.0,,thin,anything,socially,no,bachelors,banking / financial / real estate,San Francisco,2012-05-03 18:29:00,virgo,english; arabic; french,3,,,,0
+1101,42,m,straight,single,76.0,,average,vegan,socially,when drinking,bachelors,other,San Francisco,2012-07-01 00:47:00,capricorn,english,1,False,True,True,341
+1102,31,f,bisexual,single,61.0,,average,anything,socially,when drinking,,student,San Francisco,2012-04-11 07:21:00,pisces,english; spanish,2,True,True,True,0
+1103,47,m,straight,single,71.0,60000.0,average,anything,socially,no,,artistic / musical / writer,San Mateo,2012-06-30 15:23:00,gemini,english,1,,True,True,488
+1104,49,m,straight,single,69.0,,average,anything,not at all,sometimes,bachelors,computer / hardware / software,San Francisco,2012-06-30 14:00:00,aquarius,english,1,,True,True,1
+1105,30,f,straight,single,68.0,,average,,socially,no,bachelors,,San Francisco,2012-06-08 18:17:00,sagittarius,english; spanish,2,,,,0
+1106,23,m,straight,single,68.0,,average,,socially,no,bachelors,computer / hardware / software,San Francisco,2012-06-20 08:29:00,,english,1,False,True,False,4
+1107,41,m,straight,single,69.0,,average,anything,,no,bachelors,law / legal services,San Francisco,2012-06-27 22:09:00,capricorn,english; vietnamese,2,,,,321
+1108,34,m,straight,single,72.0,,fit,,socially,no,bachelors,,San Francisco,2011-09-02 15:49:00,,english,1,,True,True,121
+1109,28,m,straight,single,70.0,,average,anything,socially,no,phd,science / tech / engineering,Berkeley,2012-06-24 19:48:00,sagittarius,english; french,2,,True,True,128
+1110,35,m,straight,single,68.0,,fit,,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-29 17:41:00,cancer,english; italian,2,,True,False,192
+1111,35,f,straight,single,68.0,,average,other,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-14 03:57:00,libra,english; french; italian; german,4,False,True,True,79
+1112,33,m,straight,single,73.0,30000.0,athletic,,socially,when drinking,two-year college,hospitality / travel,Hayward,2011-11-27 00:23:00,capricorn,english; english,2,,True,True,73
+1113,29,m,straight,single,68.0,100000.0,average,,socially,,bachelors,science / tech / engineering,San Francisco,2012-04-02 19:31:00,taurus,english,1,,,,557
+1114,31,m,gay,single,74.0,,thin,anything,socially,when drinking,bachelors,,San Francisco,2012-06-30 19:19:00,libra,english; spanish; french,3,False,True,True,15
+1115,33,f,straight,single,68.0,,thin,other,socially,no,bachelors,other,Pleasant Hill,2012-06-30 12:27:00,virgo,english,1,False,True,False,135
+1116,32,m,straight,seeing someone,66.0,20000.0,average,anything,rarely,no,two-year college,construction / craftsmanship,Oakland,2012-06-28 10:13:00,sagittarius,english; german,2,,True,True,74
+1117,26,m,straight,single,69.0,,average,anything,socially,no,bachelors,banking / financial / real estate,San Mateo,2012-06-24 03:42:00,pisces,english; spanish,2,False,True,True,95
+1118,30,f,straight,single,66.0,,,,,,,,Emeryville,2012-06-27 10:59:00,,english,1,,,,212
+1119,18,m,bisexual,single,63.0,1000000.0,thin,anything,rarely,no,high school,student,Hayward,2012-06-23 08:02:00,cancer,english; spanish,2,False,True,False,54
+1120,43,m,straight,single,72.0,,athletic,anything,socially,no,masters,political / government,San Francisco,2012-06-30 10:41:00,libra,english; spanish,2,False,,,154
+1121,37,m,straight,single,68.0,,fit,,socially,yes,,other,San Francisco,2012-06-13 01:20:00,pisces,english; arabic,2,False,True,True,23
+1122,27,m,straight,single,71.0,,fit,anything,socially,no,masters,computer / hardware / software,San Francisco,2012-06-30 01:15:00,leo,english; chinese,2,False,,,0
+1123,33,m,straight,single,75.0,,fit,vegetarian,socially,no,bachelors,science / tech / engineering,Oakland,2012-06-21 11:36:00,libra,english; spanish,2,,True,True,166
+1124,41,f,bisexual,available,66.0,,fit,anything,often,no,two-year college,other,San Francisco,2012-06-23 21:19:00,cancer,english; italian; french,3,False,True,True,118
+1125,33,f,straight,available,63.0,,curvy,,socially,no,bachelors,sales / marketing / biz dev,South San Francisco,2012-05-04 08:53:00,sagittarius,english,1,False,True,True,222
+1126,24,f,straight,single,66.0,,athletic,,socially,no,bachelors,hospitality / travel,Redwood City,2012-06-30 02:06:00,gemini,english,1,,True,False,113
+1127,48,m,gay,single,69.0,,average,,socially,no,bachelors,banking / financial / real estate,Oakland,2012-06-29 18:20:00,sagittarius,english; spanish,2,,True,True,190
+1128,25,f,straight,single,68.0,,curvy,,socially,no,bachelors,student,San Francisco,2012-03-28 22:56:00,sagittarius,english,1,,True,True,114
+1129,21,m,gay,single,68.0,20000.0,fit,anything,rarely,no,bachelors,student,Berkeley,2012-06-30 22:24:00,aquarius,english; vietnamese; spanish,3,,True,False,26
+1130,28,f,straight,single,65.0,,full figured,,,,bachelors,medicine / health,San Leandro,2012-04-24 01:36:00,,english,1,,,,0
+1131,31,f,straight,single,64.0,,average,vegetarian,socially,no,bachelors,hospitality / travel,San Francisco,2012-02-22 06:57:00,libra,english; arabic; hindi,3,,True,False,126
+1132,28,m,straight,single,65.0,,,,socially,no,bachelors,law / legal services,San Francisco,2011-12-11 14:16:00,scorpio,english,1,,True,True,0
+1133,28,f,straight,single,67.0,,curvy,,socially,sometimes,bachelors,law / legal services,San Francisco,2012-01-22 17:43:00,capricorn,english,1,,,,0
+1134,26,f,straight,single,65.0,,fit,anything,socially,,masters,computer / hardware / software,San Francisco,2012-06-29 23:42:00,aquarius,english; russian; portuguese; spanish; ukrainian,5,False,True,True,160
+1135,50,m,gay,single,70.0,1000000.0,athletic,vegetarian,socially,no,,artistic / musical / writer,San Francisco,2012-06-30 18:07:00,,english,1,,,,6
+1136,27,m,straight,single,72.0,60000.0,average,,often,no,bachelors,computer / hardware / software,San Francisco,2012-01-11 13:03:00,scorpio,english,1,,True,False,19
+1137,50,f,straight,single,65.0,,average,vegetarian,rarely,no,masters,,Alameda,2012-06-22 19:29:00,scorpio,english,1,,True,True,269
+1138,31,m,straight,single,74.0,,athletic,anything,socially,sometimes,,other,San Francisco,2012-06-30 20:44:00,scorpio,english; portuguese; spanish,3,False,True,True,197
+1139,31,m,straight,single,71.0,40000.0,a little extra,anything,socially,no,two-year college,rather not say,South San Francisco,2012-06-18 13:45:00,cancer,english,1,,True,True,0
+1140,24,f,straight,single,64.0,,average,anything,socially,no,professional,student,Palo Alto,2012-06-30 10:57:00,aquarius,english,1,False,True,True,6
+1141,38,m,straight,single,72.0,,average,anything,socially,no,bachelors,sales / marketing / biz dev,Palo Alto,2012-06-29 23:25:00,virgo,english; spanish,2,False,True,False,63
+1142,38,m,straight,single,66.0,,fit,anything,often,,,,Oakland,2012-06-30 20:26:00,,english,1,False,True,True,27
+1143,22,f,bisexual,seeing someone,64.0,,average,anything,often,yes,bachelors,student,San Francisco,2012-06-29 12:41:00,libra,english; spanish,2,False,True,True,132
+1144,38,m,gay,single,67.0,,fit,vegetarian,rarely,no,bachelors,artistic / musical / writer,San Francisco,2012-06-28 23:54:00,cancer,english; french; italian; spanish,4,,,,61
+1145,20,m,straight,single,76.0,,average,anything,socially,no,bachelors,law / legal services,San Mateo,2011-10-14 16:46:00,scorpio,english; german,2,,True,True,297
+1146,20,m,straight,single,72.0,,a little extra,,socially,no,two-year college,student,San Francisco,2011-12-08 01:32:00,cancer,english; spanish; japanese,3,,True,True,0
+1147,34,m,straight,single,70.0,30000.0,average,other,often,no,bachelors,artistic / musical / writer,Oakland,2012-06-27 16:03:00,pisces,english; c++; latin; spanish,4,,True,True,217
+1148,31,m,straight,single,69.0,80000.0,athletic,anything,socially,no,bachelors,computer / hardware / software,San Mateo,2012-06-26 15:00:00,aries,english; chinese; c++,3,False,,,12
+1149,41,m,straight,single,70.0,,average,anything,rarely,sometimes,,,San Francisco,2011-06-29 23:24:00,pisces,english,1,,True,False,103
+1150,29,m,straight,single,73.0,,fit,anything,socially,no,masters,science / tech / engineering,San Francisco,2012-06-28 23:12:00,,english,1,,True,True,76
+1151,28,f,straight,single,64.0,,average,,often,no,masters,student,Burlingame,2012-03-05 23:14:00,leo,english,1,,True,False,10
+1152,31,m,straight,single,72.0,80000.0,average,anything,not at all,trying to quit,high school,transportation,Martinez,2012-06-25 20:56:00,scorpio,english,1,False,True,True,38
+1153,27,f,bisexual,seeing someone,62.0,20000.0,average,anything,socially,no,phd,science / tech / engineering,Berkeley,2012-03-10 22:30:00,taurus,english; french,2,,True,True,0
+1154,30,m,gay,available,72.0,,fit,other,socially,no,two-year college,artistic / musical / writer,San Francisco,2012-06-07 11:49:00,sagittarius,english,1,,True,True,30
+1155,25,f,straight,single,60.0,,thin,,socially,no,bachelors,,San Francisco,2012-06-30 10:08:00,scorpio,english,1,,False,True,23
+1156,23,m,straight,single,64.0,,athletic,anything,socially,no,bachelors,computer / hardware / software,Daly City,2012-06-29 08:08:00,libra,english; tagalog,2,False,True,True,93
+1157,31,f,straight,single,66.0,,fit,anything,often,no,masters,sales / marketing / biz dev,San Francisco,2012-06-24 11:04:00,gemini,english,1,,,,21
+1158,29,m,straight,single,69.0,,average,anything,rarely,no,,artistic / musical / writer,Berkeley,2012-06-28 12:08:00,capricorn,english; french; japanese; hawaiian; other,5,,True,True,275
+1159,26,m,straight,single,68.0,,average,anything,socially,no,bachelors,artistic / musical / writer,Redwood City,2012-06-30 01:23:00,capricorn,english; spanish; c++,3,,True,True,28
+1160,49,f,straight,single,64.0,,average,,socially,no,bachelors,entertainment / media,Emeryville,2012-06-25 12:01:00,,english,1,,True,False,0
+1161,20,f,straight,single,67.0,,average,vegetarian,often,when drinking,bachelors,student,San Francisco,2012-06-29 23:53:00,,english,1,False,True,True,51
+1162,29,m,straight,single,69.0,,average,,socially,,bachelors,computer / hardware / software,San Francisco,2012-06-26 00:24:00,taurus,english,1,,,,7
+1163,22,f,bisexual,seeing someone,66.0,,thin,anything,socially,sometimes,two-year college,hospitality / travel,Oakland,2012-02-13 15:30:00,gemini,english,1,,True,True,521
+1164,31,m,straight,single,67.0,100000.0,average,anything,socially,no,bachelors,science / tech / engineering,Oakland,2012-06-30 17:16:00,taurus,english,1,False,True,True,571
+1165,24,m,straight,single,70.0,,a little extra,anything,socially,trying to quit,high school,other,Hayward,2011-10-22 02:10:00,virgo,english,1,,True,True,68
+1166,25,f,straight,single,66.0,,thin,vegetarian,socially,no,bachelors,other,San Francisco,2012-06-30 18:43:00,aries,english; spanish; arabic,3,False,True,False,192
+1167,26,f,straight,single,64.0,,average,anything,socially,sometimes,bachelors,sales / marketing / biz dev,San Francisco,2012-05-27 18:47:00,scorpio,english,1,False,True,False,96
+1168,28,m,straight,single,69.0,50000.0,average,anything,,,bachelors,construction / craftsmanship,San Francisco,2012-06-27 11:28:00,cancer,english; spanish; french,3,False,True,True,23
+1169,41,m,gay,single,70.0,,fit,,socially,no,,computer / hardware / software,San Francisco,2012-06-29 23:52:00,libra,english; spanish,2,,,,42
+1170,28,m,straight,single,71.0,,average,,socially,no,bachelors,hospitality / travel,San Francisco,2012-04-06 00:55:00,aries,english,1,,,,47
+1171,45,f,straight,single,63.0,,athletic,other,socially,no,bachelors,education / academia,Novato,2012-06-29 23:24:00,capricorn,english,1,True,True,True,84
+1172,27,m,straight,single,71.0,,athletic,anything,not at all,sometimes,,computer / hardware / software,Mountain View,2012-06-29 11:09:00,libra,english; spanish; danish,3,False,True,True,132
+1173,24,m,straight,single,67.0,,athletic,,socially,no,bachelors,other,San Francisco,2012-06-13 12:55:00,scorpio,english; spanish,2,,True,False,67
+1174,31,m,straight,single,73.0,,thin,anything,socially,,bachelors,executive / management,San Francisco,2012-06-14 02:02:00,,english; spanish,2,False,,,0
+1175,55,f,straight,single,66.0,,average,anything,socially,,two-year college,medicine / health,Berkeley,2012-06-30 15:16:00,aries,english,1,,,,0
+1176,32,m,straight,single,68.0,,athletic,anything,rarely,no,bachelors,sales / marketing / biz dev,San Mateo,2012-06-30 11:00:00,leo,english; french,2,False,True,True,415
+1177,28,m,straight,single,71.0,,thin,,socially,sometimes,,other,San Francisco,2011-12-24 21:41:00,gemini,english,1,,,,14
+1178,41,f,gay,single,67.0,,athletic,,socially,no,bachelors,law / legal services,Oakland,2012-06-29 12:29:00,pisces,english; vietnamese,2,,True,True,59
+1179,30,m,straight,single,74.0,,full figured,,rarely,no,bachelors,student,Berkeley,2012-06-26 20:21:00,aquarius,english,1,,,,102
+1180,40,m,straight,single,73.0,,average,anything,not at all,no,bachelors,unemployed,Berkeley,2012-06-19 11:06:00,virgo,english; spanish,2,False,True,True,255
+1181,33,f,straight,single,61.0,,a little extra,,,no,bachelors,clerical / administrative,San Francisco,2012-06-29 02:08:00,,english,1,False,,,27
+1182,22,f,straight,single,66.0,,thin,other,socially,no,bachelors,student,Richmond,2012-06-30 19:08:00,taurus,english; spanish,2,False,True,True,78
+1183,29,m,straight,single,66.0,,fit,anything,socially,no,bachelors,other,Martinez,2012-06-29 19:06:00,,english,1,False,,,150
+1184,29,m,straight,single,71.0,,fit,vegetarian,socially,no,masters,computer / hardware / software,San Francisco,2012-06-21 20:07:00,,english; german; french,3,,True,False,87
+1185,63,f,straight,available,63.0,,average,other,socially,no,bachelors,science / tech / engineering,Oakland,2012-06-28 08:36:00,cancer,english; spanish,2,,True,True,62
+1186,25,m,straight,single,73.0,,average,anything,often,no,bachelors,computer / hardware / software,San Francisco,2012-06-29 16:10:00,aries,english; spanish,2,,True,True,71
+1187,38,m,straight,available,68.0,,,,rarely,no,bachelors,computer / hardware / software,Hayward,2012-06-27 16:03:00,gemini,english; russian; spanish,3,,True,True,434
+1188,22,m,straight,single,70.0,,,anything,often,yes,bachelors,,Oakland,2012-06-28 12:01:00,,english; italian; spanish,3,,,,114
+1189,22,m,gay,single,70.0,,skinny,,,no,,student,Alameda,2011-11-27 18:02:00,gemini,english,1,,True,False,50
+1190,35,m,straight,single,69.0,,average,anything,socially,no,bachelors,entertainment / media,Vallejo,2012-06-30 22:36:00,libra,english; spanish,2,,True,False,97
+1191,23,m,straight,single,71.0,,athletic,,socially,no,bachelors,student,San Francisco,2012-06-20 19:59:00,pisces,english,1,False,True,True,28
+1192,31,m,straight,single,73.0,150000.0,athletic,,socially,no,professional,law / legal services,San Francisco,2012-06-29 20:15:00,sagittarius,english; bengali; hindi; spanish,4,,True,True,135
+1193,21,f,straight,single,65.0,,curvy,anything,socially,no,bachelors,student,Berkeley,2012-06-30 22:06:00,pisces,english,1,False,True,True,57
+1194,29,m,gay,seeing someone,75.0,,thin,vegetarian,socially,no,,clerical / administrative,Hayward,2012-04-15 01:46:00,virgo,english; spanish,2,,True,True,118
+1195,23,f,bisexual,seeing someone,64.0,,fit,,often,sometimes,bachelors,other,Oakland,2012-05-17 21:58:00,aquarius,english; spanish,2,,,,53
+1196,29,m,straight,single,70.0,40000.0,athletic,anything,socially,no,bachelors,education / academia,Vallejo,2012-06-30 00:28:00,cancer,english,1,False,True,True,76
+1197,30,f,straight,single,62.0,,fit,anything,socially,no,bachelors,other,San Francisco,2012-06-28 23:03:00,taurus,english,1,False,,,149
+1198,30,m,straight,single,71.0,,,,socially,,,,Pleasant Hill,2012-06-27 16:02:00,taurus,english,1,False,,,8
+1199,28,f,straight,single,64.0,,overweight,,rarely,no,bachelors,medicine / health,San Francisco,2012-06-23 12:31:00,cancer,english; spanish,2,True,,,216
+1200,36,f,straight,single,66.0,,average,,often,no,masters,political / government,San Francisco,2012-06-29 22:35:00,libra,english; french,2,,True,True,19
+1201,27,f,straight,single,66.0,,fit,,socially,no,bachelors,medicine / health,San Francisco,2012-06-24 08:42:00,scorpio,english,1,,True,True,95
+1202,41,m,straight,single,70.0,70000.0,fit,,socially,no,bachelors,other,Oakland,2012-06-23 21:05:00,cancer,english,1,,True,False,153
+1203,44,m,straight,single,76.0,,,,socially,no,bachelors,science / tech / engineering,San Leandro,2012-06-21 23:21:00,pisces,english,1,,,,128
+1204,60,m,gay,single,67.0,,athletic,,not at all,no,bachelors,construction / craftsmanship,Oakland,2012-06-30 17:28:00,libra,english,1,False,True,True,98
+1205,39,f,straight,single,68.0,100000.0,fit,,socially,sometimes,phd,executive / management,Redwood City,2012-06-07 12:41:00,sagittarius,english,1,,True,True,137
+1206,24,m,straight,single,72.0,,thin,anything,rarely,no,bachelors,student,Berkeley,2012-06-22 19:22:00,,english; german; spanish,3,,,,239
+1207,28,m,straight,single,65.0,70000.0,average,anything,not at all,no,professional,science / tech / engineering,San Francisco,2012-06-30 21:07:00,scorpio,english; bengali; japanese; arabic,4,False,True,True,129
+1208,26,f,straight,single,64.0,,thin,vegetarian,socially,no,bachelors,artistic / musical / writer,San Francisco,2012-06-24 19:15:00,,english,1,,True,True,3
+1209,60,f,straight,single,67.0,,average,anything,socially,no,bachelors,education / academia,Larkspur,2012-06-28 14:20:00,sagittarius,english,1,True,True,True,126
+1210,28,m,straight,single,70.0,,average,,socially,no,bachelors,,Palo Alto,2012-06-25 00:31:00,,english; hebrew,2,,,,119
+1211,39,m,straight,single,68.0,,average,,socially,no,bachelors,science / tech / engineering,San Francisco,2012-06-24 21:35:00,pisces,english,1,,,,63
+1212,23,m,straight,single,71.0,,athletic,,not at all,no,,,Emeryville,2011-07-28 09:45:00,,english,1,,,,0
+1213,45,m,straight,single,68.0,60000.0,average,other,socially,no,bachelors,hospitality / travel,San Francisco,2012-04-24 19:33:00,cancer,english; spanish,2,True,True,False,391
+1214,36,m,straight,single,73.0,,athletic,anything,socially,no,masters,banking / financial / real estate,San Francisco,2012-06-26 22:35:00,libra,english; spanish; chinese,3,False,,,26
+1215,33,f,straight,single,67.0,,thin,anything,socially,no,masters,banking / financial / real estate,San Francisco,2012-06-23 13:56:00,,english,1,False,True,True,128
+1216,31,m,gay,single,66.0,100000.0,fit,,socially,no,masters,executive / management,San Francisco,2012-06-29 22:11:00,aries,english; french; vietnamese,3,,,,86
+1217,20,m,straight,single,66.0,,,,,,,,San Rafael,2011-10-07 18:35:00,,english,1,,,,0
+1218,44,m,straight,single,66.0,,athletic,,rarely,no,,science / tech / engineering,Walnut Creek,2012-06-30 15:32:00,pisces,english,1,False,True,True,334
+1219,27,m,straight,single,73.0,,athletic,anything,very often,yes,masters,artistic / musical / writer,San Francisco,2012-06-29 14:17:00,,english; french; spanish; german,4,False,,,26
+1220,29,f,straight,single,65.0,,curvy,,socially,no,bachelors,sales / marketing / biz dev,Walnut Creek,2012-06-30 20:21:00,taurus,english,1,False,True,False,0
+1221,32,f,straight,single,67.0,,,anything,socially,,masters,,Oakland,2012-06-29 22:36:00,leo,english; spanish,2,False,True,True,84
+1222,31,f,straight,single,61.0,,fit,,socially,no,masters,entertainment / media,San Francisco,2012-06-28 23:32:00,virgo,english; chinese; french,3,,True,False,47
+1223,38,f,straight,single,68.0,,average,anything,socially,,bachelors,computer / hardware / software,San Francisco,2012-05-28 14:18:00,pisces,english; italian; russian; french; lithuanian,5,,True,False,82
+1224,24,m,bisexual,single,69.0,,,anything,socially,no,bachelors,computer / hardware / software,Palo Alto,2012-05-26 11:05:00,leo,english; french; spanish,3,,,,232
+1225,26,f,straight,single,66.0,,average,,often,no,,other,San Francisco,2012-06-29 21:34:00,leo,english; bulgarian; swahili,3,,,,74
+1226,21,m,straight,single,73.0,20000.0,average,anything,socially,yes,two-year college,sales / marketing / biz dev,Palo Alto,2012-06-30 09:34:00,scorpio,english,1,False,,,73
+1227,30,m,straight,single,71.0,,average,,socially,when drinking,bachelors,construction / craftsmanship,San Francisco,2012-06-25 05:22:00,scorpio,english,1,,True,False,67
+1228,61,f,straight,single,60.0,,full figured,,socially,no,,retired,Richmond,2012-05-16 10:28:00,taurus,english,1,,,,63
+1229,20,f,straight,single,60.0,,,,rarely,,,,San Francisco,2011-11-25 21:00:00,,english,1,,,,145
+1230,27,f,straight,single,66.0,,athletic,anything,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-29 16:37:00,taurus,english; italian,2,False,True,True,146
+1231,27,m,straight,single,71.0,,athletic,anything,often,no,masters,banking / financial / real estate,San Francisco,2012-06-30 21:22:00,leo,english; spanish; farsi,3,False,True,False,128
+1232,33,m,straight,single,76.0,,average,anything,often,yes,bachelors,,San Francisco,2012-06-30 19:40:00,,english,1,,,,43
+1233,48,f,straight,single,63.0,,average,anything,socially,no,masters,,Daly City,2012-06-27 21:21:00,virgo,english; tagalog,2,True,True,False,111
+1234,28,m,gay,seeing someone,64.0,,skinny,,not at all,no,bachelors,,San Francisco,2012-06-19 22:37:00,,english,1,,True,False,68
+1235,52,f,straight,single,72.0,,average,anything,rarely,no,professional,computer / hardware / software,San Francisco,2012-06-27 07:23:00,scorpio,english,1,,,,18
+1236,26,m,gay,single,71.0,,rather not say,other,socially,no,bachelors,other,San Francisco,2012-01-29 10:37:00,gemini,english; khmer; french; korean,4,,,,84
+1237,25,m,straight,single,73.0,20000.0,athletic,,socially,no,bachelors,military,Alameda,2012-06-02 10:33:00,gemini,english; german,2,False,True,False,0
+1238,28,m,straight,single,77.0,,thin,,,,bachelors,science / tech / engineering,Oakland,2012-06-18 18:12:00,,english,1,,True,False,8
+1239,28,m,straight,single,72.0,,fit,anything,socially,no,phd,student,San Francisco,2012-06-28 03:17:00,sagittarius,english; spanish,2,,True,True,44
+1240,25,m,straight,single,75.0,,athletic,anything,often,no,bachelors,sales / marketing / biz dev,San Mateo,2012-06-30 20:06:00,gemini,english,1,False,True,True,198
+1241,27,m,straight,single,67.0,,fit,other,socially,no,bachelors,sales / marketing / biz dev,San Mateo,2012-04-26 12:55:00,libra,english; spanish,2,,True,True,25
+1242,28,f,straight,single,66.0,,,,,,bachelors,artistic / musical / writer,San Francisco,2012-06-30 20:37:00,gemini,english,1,False,True,False,125
+1243,32,f,straight,single,67.0,,fit,anything,often,no,masters,medicine / health,Palo Alto,2012-06-30 21:08:00,libra,english; spanish; dutch,3,False,True,False,257
+1244,26,f,gay,single,64.0,,curvy,anything,rarely,sometimes,two-year college,hospitality / travel,San Francisco,2011-11-06 20:48:00,aries,english; spanish,2,,,,21
+1245,22,m,straight,single,66.0,,a little extra,anything,socially,when drinking,two-year college,student,San Francisco,2012-06-29 22:01:00,leo,english; spanish,2,,,,72
+1246,52,f,straight,single,70.0,100000.0,,,socially,no,masters,executive / management,Millbrae,2012-05-12 09:37:00,pisces,english; spanish,2,False,True,True,113
+1247,42,f,straight,single,64.0,,fit,vegetarian,socially,no,bachelors,medicine / health,San Francisco,2012-06-30 18:20:00,leo,english; french; italian,3,False,True,True,8
+1248,21,f,bisexual,single,68.0,,average,anything,socially,when drinking,bachelors,student,San Francisco,2012-06-30 21:09:00,sagittarius,english,1,False,True,False,125
+1249,24,f,straight,single,68.0,,average,,socially,when drinking,bachelors,other,San Francisco,2012-06-26 20:58:00,scorpio,english; italian; german; french,4,,True,True,13
+1250,27,m,straight,single,70.0,,fit,,often,yes,bachelors,other,San Francisco,2012-06-29 14:16:00,scorpio,english,1,,,,24
+1251,27,m,straight,single,73.0,,,,socially,no,bachelors,computer / hardware / software,San Francisco,2012-06-30 02:42:00,capricorn,english; japanese,2,False,True,True,82
+1252,24,m,straight,single,73.0,,athletic,anything,not at all,no,bachelors,science / tech / engineering,Belmont,2012-06-30 14:23:00,gemini,english,1,,True,True,270
+1253,25,m,straight,single,73.0,,athletic,anything,socially,no,bachelors,science / tech / engineering,South San Francisco,2012-06-30 10:23:00,cancer,english; italian,2,False,True,True,171
+1254,30,m,straight,single,68.0,,a little extra,,rarely,no,bachelors,executive / management,San Mateo,2012-03-11 22:59:00,aries,english; chinese,2,False,,,34
+1255,33,m,straight,single,68.0,,average,,rarely,sometimes,professional,medicine / health,San Francisco,2012-02-22 08:50:00,pisces,english; spanish; chinese,3,,,,0
+1256,27,m,straight,single,74.0,80000.0,fit,anything,socially,when drinking,bachelors,sales / marketing / biz dev,Palo Alto,2012-06-30 00:49:00,taurus,english; russian; spanish,3,,True,True,67
+1257,24,m,straight,single,71.0,,fit,anything,socially,no,phd,student,San Francisco,2012-06-29 20:46:00,sagittarius,english,1,,True,True,18
+1258,32,f,straight,single,65.0,,average,anything,socially,no,professional,medicine / health,San Francisco,2012-06-27 23:35:00,,english,1,,,,0
+1259,24,m,straight,single,70.0,20000.0,average,,socially,no,masters,student,San Francisco,2011-12-03 09:36:00,scorpio,english; french; hebrew; spanish; german,5,,True,False,59
+1260,36,f,bisexual,single,63.0,,,vegan,often,trying to quit,bachelors,other,Oakland,2012-06-01 07:39:00,libra,english; spanish; serbian,3,False,True,True,103
+1261,20,m,gay,available,69.0,20000.0,average,,very often,sometimes,,sales / marketing / biz dev,Berkeley,2012-06-26 12:45:00,aquarius,english,1,,True,True,119
+1262,25,f,bisexual,seeing someone,66.0,,thin,,rarely,no,bachelors,artistic / musical / writer,San Francisco,2012-06-21 22:38:00,aries,english; japanese; french,3,,True,True,512
+1263,27,f,straight,single,63.0,,skinny,,socially,no,,,Berkeley,2011-12-26 20:51:00,,english; chinese; french,3,,,,32
+1264,30,m,straight,single,70.0,,a little extra,anything,socially,sometimes,,construction / craftsmanship,Richmond,2012-06-24 22:35:00,libra,english; french; latin; spanish,4,False,True,True,265
+1265,22,f,straight,single,65.0,,full figured,anything,rarely,no,bachelors,other,Oakland,2012-07-01 02:49:00,leo,english,1,,True,False,122
+1266,35,m,straight,single,74.0,,athletic,anything,socially,no,masters,executive / management,San Francisco,2012-06-18 22:15:00,,english,1,,True,False,233
+1267,33,m,straight,single,73.0,,fit,,socially,no,bachelors,,Berkeley,2012-06-30 03:59:00,leo,english; spanish,2,False,,,364
+1268,36,m,gay,single,68.0,,average,anything,socially,no,masters,banking / financial / real estate,San Francisco,2012-06-29 06:23:00,taurus,english; italian; french; spanish,4,,True,False,14
+1269,29,m,straight,single,69.0,,fit,anything,socially,no,professional,law / legal services,San Francisco,2012-06-29 09:14:00,,english; spanish,2,False,True,False,118
+1270,18,f,bisexual,single,69.0,,average,,socially,yes,,,San Francisco,2012-06-30 10:08:00,,english,1,,,,30
+1271,19,f,straight,single,63.0,,fit,,socially,,bachelors,,San Francisco,2012-01-12 00:26:00,,english,1,,,,20
+1272,37,m,straight,single,71.0,70000.0,fit,,often,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-11 17:11:00,,english,1,,True,True,156
+1273,42,m,straight,single,68.0,,average,,socially,no,,,San Francisco,2012-03-24 02:03:00,,english; chinese,2,,,,36
+1274,24,m,gay,single,71.0,50000.0,a little extra,,socially,no,bachelors,other,San Francisco,2012-06-21 19:23:00,cancer,english; french; russian,3,,,,0
+1275,35,f,straight,single,64.0,,average,anything,socially,no,bachelors,banking / financial / real estate,San Francisco,2012-06-28 14:44:00,aquarius,english; spanish,2,False,True,True,103
+1276,44,m,straight,single,67.0,,average,anything,not at all,no,masters,medicine / health,San Francisco,2012-06-23 19:52:00,sagittarius,english,1,False,True,True,25
+1277,34,f,straight,single,64.0,,average,other,socially,,,medicine / health,San Francisco,2012-06-05 02:53:00,cancer,english,1,,True,False,16
+1278,35,m,straight,single,72.0,,fit,anything,socially,no,masters,executive / management,San Francisco,2011-10-28 00:12:00,sagittarius,english; arabic; spanish,3,,,,104
+1279,35,f,bisexual,available,64.0,,fit,vegetarian,socially,when drinking,bachelors,computer / hardware / software,San Francisco,2012-06-27 07:31:00,gemini,english; spanish; hebrew; french; c++,5,True,True,True,82
+1280,20,m,straight,single,69.0,,athletic,anything,socially,no,bachelors,student,Berkeley,2012-06-30 14:10:00,leo,english; spanish; turkish,3,,,,135
+1281,23,m,gay,single,70.0,20000.0,fit,anything,,,,artistic / musical / writer,San Francisco,2012-03-20 13:16:00,libra,english; japanese; russian; spanish; other,5,False,True,False,91
+1282,31,m,straight,single,72.0,100000.0,athletic,,often,no,masters,sales / marketing / biz dev,San Francisco,2012-05-27 23:28:00,leo,english,1,,True,False,2
+1283,32,f,straight,single,65.0,,fit,anything,socially,no,masters,science / tech / engineering,Palo Alto,2012-06-08 00:17:00,,english; spanish; chinese,3,False,True,True,171
+1284,64,m,straight,single,69.0,150000.0,fit,vegan,socially,no,phd,medicine / health,Albany,2012-06-30 01:06:00,virgo,english; french; german,3,True,True,True,128
+1285,35,m,straight,single,70.0,,,,,,phd,education / academia,Oakland,2012-06-29 17:00:00,leo,english; hebrew; sign language,3,,,,79
+1286,28,m,straight,single,68.0,,average,,,,,,San Francisco,2012-06-30 15:34:00,virgo,english,1,,,,3
+1287,22,m,straight,single,68.0,,average,kosher,rarely,no,bachelors,computer / hardware / software,Mountain View,2012-06-30 23:58:00,,english,1,False,,,64
+1288,27,m,straight,single,67.0,,a little extra,,socially,no,bachelors,unemployed,Walnut Creek,2012-06-28 12:41:00,scorpio,english,1,,True,True,511
+1289,42,f,straight,single,64.0,,average,anything,socially,no,two-year college,education / academia,Pleasant Hill,2012-06-29 11:17:00,cancer,english; portuguese; spanish,3,False,True,True,136
+1290,26,m,straight,single,74.0,,average,anything,socially,no,two-year college,science / tech / engineering,San Francisco,2012-06-25 05:38:00,pisces,english,1,False,True,True,49
+1291,30,f,straight,single,66.0,150000.0,fit,,socially,no,bachelors,executive / management,San Francisco,2012-06-27 08:51:00,sagittarius,english; russian; spanish,3,False,False,True,223
+1292,35,m,straight,single,67.0,,athletic,,,,bachelors,sales / marketing / biz dev,San Francisco,2012-01-13 12:03:00,,english; farsi; spanish,3,,True,False,292
+1293,22,m,gay,single,70.0,,fit,vegan,socially,no,bachelors,student,San Francisco,2012-05-11 17:14:00,gemini,english,1,False,,,73
+1294,26,m,straight,available,67.0,,fit,anything,often,when drinking,bachelors,education / academia,San Francisco,2012-06-30 01:09:00,libra,english; russian; french,3,False,True,True,138
+1295,34,m,straight,single,72.0,,average,,socially,no,masters,computer / hardware / software,Berkeley,2012-06-29 07:55:00,gemini,english,1,,True,True,73
+1296,34,m,straight,single,69.0,,thin,vegetarian,socially,,,entertainment / media,San Francisco,2012-05-25 00:21:00,sagittarius,english; french,2,,,,93
+1297,34,m,straight,single,73.0,,athletic,anything,socially,no,bachelors,other,Alameda,2012-06-18 20:13:00,taurus,english,1,,True,False,47
+1298,36,f,straight,single,70.0,,curvy,,socially,no,masters,education / academia,Oakland,2012-06-29 21:08:00,sagittarius,english,1,,True,False,95
+1299,62,f,straight,single,62.0,,average,anything,socially,no,two-year college,,Green Brae,2012-06-25 23:37:00,aquarius,english,1,,,,42
+1300,30,f,straight,single,62.0,,fit,anything,rarely,no,masters,education / academia,Berkeley,2012-06-28 16:22:00,,english; spanish; portuguese,3,False,,,385
+1301,25,f,bisexual,seeing someone,65.0,,fit,vegan,socially,when drinking,,artistic / musical / writer,San Francisco,2011-09-18 19:42:00,cancer,english; sign language; spanish,3,,True,True,49
+1302,52,f,straight,single,66.0,,curvy,anything,socially,no,masters,banking / financial / real estate,Novato,2012-06-27 14:39:00,gemini,english,1,True,True,False,191
+1303,24,f,straight,single,67.0,20000.0,curvy,anything,socially,yes,two-year college,sales / marketing / biz dev,San Leandro,2012-05-26 17:32:00,gemini,english; spanish; portuguese,3,True,True,True,245
+1304,41,f,straight,single,66.0,,athletic,anything,often,no,bachelors,other,San Francisco,2012-06-29 09:43:00,taurus,english,1,False,True,True,2
+1305,51,m,straight,single,70.0,,fit,anything,socially,no,bachelors,artistic / musical / writer,Oakland,2012-06-29 11:51:00,leo,english,1,,True,True,307
+1306,32,f,straight,single,66.0,,average,anything,socially,no,masters,entertainment / media,Palo Alto,2012-06-30 04:55:00,scorpio,english; dutch,2,False,True,False,182
+1307,39,f,straight,single,63.0,,fit,,socially,no,,,Oakland,2012-05-09 21:20:00,pisces,english; spanish; russian; chinese,4,,True,True,139
+1308,26,m,straight,single,70.0,,athletic,,socially,no,,,San Francisco,2012-06-30 13:21:00,,english,1,,True,False,34
+1309,35,f,straight,single,66.0,,fit,anything,socially,,professional,law / legal services,San Francisco,2012-06-28 08:48:00,cancer,english,1,False,True,True,199
+1310,39,m,straight,single,71.0,30000.0,,,not at all,no,high school,other,Rodeo,2012-06-29 08:18:00,virgo,english,1,False,,,283
+1311,29,m,straight,single,65.0,,athletic,vegetarian,socially,no,,,San Francisco,2012-06-29 21:37:00,leo,english; spanish; italian; japanese; german,5,,True,False,135
+1312,23,f,straight,single,67.0,,athletic,,socially,no,bachelors,student,Burlingame,2012-06-20 15:25:00,aries,english; german,2,,True,True,101
+1313,24,m,straight,single,70.0,,skinny,,socially,,bachelors,,Berkeley,2012-06-25 17:31:00,,english; spanish,2,,,,48
+1314,40,m,gay,single,74.0,,athletic,anything,socially,when drinking,,other,San Francisco,2012-03-12 02:29:00,virgo,english,1,False,True,True,0
+1315,23,m,straight,single,74.0,,average,anything,socially,,bachelors,unemployed,Berkeley,2012-06-29 22:29:00,scorpio,english; arabic; spanish,3,,True,True,27
+1316,28,f,bisexual,single,65.0,,average,,not at all,no,bachelors,student,Oakland,2012-06-29 23:55:00,cancer,english; spanish,2,,False,True,171
+1317,40,f,straight,single,63.0,,fit,,socially,no,bachelors,banking / financial / real estate,San Francisco,2011-11-26 10:47:00,taurus,english,1,,True,False,138
+1318,51,f,straight,single,63.0,,average,,socially,no,bachelors,education / academia,San Francisco,2012-06-22 03:35:00,virgo,english; chinese,2,True,,,125
+1319,47,m,straight,single,77.0,,fit,anything,socially,no,bachelors,executive / management,Mill Valley,2012-06-30 17:39:00,virgo,english,1,True,True,True,268
+1320,24,f,straight,single,63.0,,,,rarely,no,,medicine / health,San Francisco,2012-06-30 23:51:00,virgo,english; chinese,2,,True,True,69
+1321,54,f,straight,single,67.0,,curvy,other,rarely,no,bachelors,banking / financial / real estate,San Leandro,2012-06-26 20:46:00,cancer,english,1,,,,0
+1322,26,m,straight,single,71.0,20000.0,fit,,socially,no,bachelors,hospitality / travel,Novato,2012-06-30 12:47:00,leo,english; spanish,2,,,,227
+1323,40,m,straight,single,71.0,,average,,socially,,,executive / management,Muir Beach,2012-06-30 15:18:00,,english; spanish; hebrew; german; russian,5,True,True,True,83
+1324,37,m,straight,available,72.0,,fit,,,no,,,San Francisco,2012-02-01 02:31:00,,english,1,,True,True,179
+1325,36,m,straight,single,63.0,,average,anything,socially,no,,other,San Francisco,2012-06-30 04:48:00,pisces,english,1,,True,True,134
+1326,30,f,straight,single,67.0,,average,anything,socially,sometimes,high school,other,Pleasant Hill,2012-06-30 13:05:00,capricorn,english,1,False,True,True,194
+1327,27,f,straight,single,70.0,1000000.0,average,anything,rarely,sometimes,,other,San Francisco,2012-06-29 16:39:00,taurus,english,1,,True,False,20
+1328,32,m,straight,single,68.0,,average,anything,socially,no,bachelors,banking / financial / real estate,Burlingame,2012-01-07 22:55:00,,english; chinese,2,,True,False,114
+1329,46,m,straight,single,72.0,40000.0,average,anything,rarely,no,high school,construction / craftsmanship,Millbrae,2012-06-29 18:01:00,leo,english; english,2,,False,True,117
+1330,25,m,straight,single,69.0,150000.0,average,anything,socially,no,masters,banking / financial / real estate,San Francisco,2012-06-30 10:00:00,gemini,english; korean,2,False,,,310
+1331,57,m,straight,single,68.0,,fit,,socially,no,bachelors,other,San Francisco,2012-06-18 20:09:00,capricorn,english; spanish,2,True,,,133
+1332,30,m,straight,single,72.0,,athletic,,socially,no,phd,political / government,San Francisco,2012-06-14 22:18:00,,english; french; spanish,3,,,,96
+1333,36,m,straight,single,70.0,,average,anything,socially,no,bachelors,rather not say,San Francisco,2012-06-29 12:54:00,libra,english; spanish,2,,,,20
+1334,37,f,bisexual,single,66.0,,athletic,anything,socially,no,masters,education / academia,Oakland,2012-05-16 20:08:00,pisces,english,1,False,True,False,307
+1335,26,m,straight,single,68.0,,average,,socially,no,masters,science / tech / engineering,San Leandro,2012-06-30 20:43:00,,english; chinese,2,,True,True,11
+1336,35,m,straight,single,75.0,,thin,other,rarely,sometimes,bachelors,banking / financial / real estate,San Francisco,2012-06-03 15:42:00,aquarius,english; portuguese,2,,True,True,228
+1337,31,m,straight,single,73.0,,average,,socially,no,bachelors,banking / financial / real estate,San Francisco,2011-11-14 23:47:00,,english,1,,True,False,82
+1338,25,m,straight,single,68.0,,average,,socially,no,professional,,San Francisco,2012-06-30 22:46:00,,english; french; hindi,3,,,,97
+1339,23,f,straight,seeing someone,66.0,,average,,socially,when drinking,bachelors,education / academia,San Francisco,2012-04-05 13:49:00,cancer,english,1,,True,True,8
+1340,31,f,straight,single,66.0,,curvy,,socially,no,phd,education / academia,San Francisco,2012-06-13 10:05:00,taurus,english; french; german,3,False,True,False,145
+1341,26,f,straight,single,73.0,,average,anything,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-30 10:00:00,libra,english,1,False,True,False,116
+1342,18,m,straight,single,72.0,,athletic,anything,rarely,no,two-year college,artistic / musical / writer,Oakland,2012-06-30 10:20:00,sagittarius,english; spanish; german; french; japanese,5,False,True,True,183
+1343,39,m,straight,single,67.0,,fit,anything,often,no,bachelors,science / tech / engineering,San Francisco,2012-06-30 12:11:00,aries,english; spanish,2,False,True,True,22
+1344,47,f,straight,single,64.0,,average,,rarely,no,,computer / hardware / software,Redwood City,2012-06-28 00:32:00,,english,1,,True,True,223
+1345,34,f,straight,single,62.0,100000.0,curvy,vegetarian,socially,no,bachelors,medicine / health,Oakland,2012-06-28 21:42:00,pisces,english,1,True,True,False,126
+1346,33,m,gay,single,72.0,,,,socially,when drinking,,other,Oakland,2012-06-26 01:28:00,libra,english; spanish,2,,True,False,492
+1347,23,f,straight,single,61.0,,a little extra,,not at all,no,,student,San Francisco,2012-06-05 13:09:00,aries,english,1,,True,True,62
+1348,29,m,straight,seeing someone,71.0,40000.0,skinny,anything,socially,no,bachelors,political / government,San Francisco,2012-06-28 21:29:00,virgo,english; japanese; german,3,,True,True,224
+1349,20,m,straight,single,68.0,,full figured,,socially,trying to quit,high school,transportation,San Mateo,2012-06-14 14:39:00,aries,english,1,False,,,2
+1350,42,m,straight,single,71.0,,athletic,anything,socially,no,bachelors,executive / management,San Francisco,2012-06-29 17:18:00,pisces,english,1,False,,,60
+1351,32,m,straight,available,75.0,,athletic,anything,not at all,sometimes,,,Oakland,2012-02-20 10:37:00,,english,1,,,,74
+1352,40,f,straight,single,69.0,,full figured,anything,socially,no,masters,executive / management,Oakland,2012-06-22 16:49:00,gemini,english; spanish,2,,True,True,103
+1353,23,m,gay,single,66.0,,fit,,socially,no,bachelors,student,Berkeley,2011-10-07 02:32:00,scorpio,english; chinese; japanese; korean; spanish,5,,True,True,149
+1354,55,m,straight,single,69.0,,fit,,socially,no,masters,medicine / health,San Francisco,2011-12-17 17:27:00,aries,english; german,2,,True,True,17
+1355,65,m,gay,single,73.0,,,,rarely,no,,other,San Francisco,2012-06-22 08:14:00,sagittarius,english,1,,True,True,23
+1356,26,m,gay,single,72.0,,fit,anything,often,no,bachelors,artistic / musical / writer,San Francisco,2012-04-17 20:28:00,taurus,english; french,2,,True,True,23
+1357,52,m,straight,single,72.0,,,,,,,,San Francisco,2011-07-22 00:30:00,leo,english,1,,True,True,131
+1358,22,m,straight,single,69.0,,athletic,anything,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-27 17:15:00,cancer,english; spanish,2,,True,True,47
+1359,33,m,straight,single,76.0,80000.0,athletic,anything,socially,no,bachelors,computer / hardware / software,San Francisco,2012-06-11 16:30:00,aquarius,english; spanish; japanese; c++; sign language,5,,,,242
+1360,19,m,straight,single,69.0,,athletic,anything,rarely,no,bachelors,computer / hardware / software,Stanford,2012-06-30 04:19:00,taurus,english,1,,,,0
+1361,21,m,straight,single,67.0,60000.0,jacked,,socially,no,bachelors,sales / marketing / biz dev,Martinez,2012-02-20 23:54:00,aries,english,1,False,,,33
+1362,30,m,straight,single,70.0,,average,,socially,no,bachelors,science / tech / engineering,San Francisco,2012-06-30 02:14:00,,english,1,,,,55
+1363,21,m,gay,single,71.0,,fit,anything,rarely,no,bachelors,student,San Francisco,2012-06-27 19:07:00,aquarius,english; sign language,2,,,,14
+1364,22,f,straight,single,61.0,,average,anything,socially,no,bachelors,medicine / health,San Francisco,2012-06-30 00:58:00,scorpio,english,1,,,,7
+1365,22,m,bisexual,single,74.0,,thin,anything,socially,no,two-year college,artistic / musical / writer,Oakland,2012-06-30 14:29:00,virgo,english; french,2,False,True,True,89
+1366,52,f,gay,single,68.0,,overweight,,not at all,no,bachelors,medicine / health,Oakland,2012-05-18 15:01:00,sagittarius,english,1,,,,97
+1367,33,m,straight,single,67.0,,athletic,,socially,no,phd,science / tech / engineering,San Francisco,2012-06-26 22:20:00,,english,1,,,,86
+1368,41,m,straight,single,70.0,,athletic,,socially,no,bachelors,entertainment / media,Daly City,2012-06-30 07:13:00,taurus,english,1,True,,,31
+1369,27,m,gay,single,74.0,,fit,,rarely,yes,masters,,San Francisco,2012-06-30 15:40:00,leo,english,1,False,,,106
+1370,38,f,straight,single,66.0,,average,anything,socially,no,bachelors,political / government,Emeryville,2012-06-28 22:59:00,,english,1,False,,,163
+1371,59,f,straight,single,61.0,,curvy,anything,rarely,no,bachelors,sales / marketing / biz dev,Alameda,2012-06-07 07:59:00,virgo,english,1,,True,True,307
+1372,43,f,straight,available,69.0,,athletic,,socially,no,bachelors,entertainment / media,Oakland,2012-06-26 23:09:00,virgo,english; french; spanish,3,,,,242
+1373,19,f,straight,single,69.0,,skinny,,socially,no,high school,student,Oakland,2011-07-27 13:04:00,cancer,english,1,,,,0
+1374,64,m,straight,single,69.0,,a little extra,,,,,,Novato,2012-06-29 17:18:00,,english,1,,,,101
+1375,32,f,straight,single,64.0,,athletic,anything,socially,when drinking,,,San Francisco,2012-06-24 21:18:00,libra,english,1,False,,,99
+1376,29,f,gay,single,63.0,,jacked,,rarely,,masters,medicine / health,San Francisco,2012-06-30 16:21:00,taurus,english; vietnamese,2,,True,True,79
+1377,52,m,straight,single,68.0,,fit,,socially,no,masters,computer / hardware / software,San Francisco,2012-06-18 11:47:00,aries,english,1,,True,False,62
+1378,59,m,straight,single,68.0,,fit,anything,socially,yes,,,San Francisco,2012-06-30 10:12:00,,english,1,,,,0
+1379,30,m,straight,single,75.0,,a little extra,,rarely,no,two-year college,student,Vallejo,2012-06-30 23:56:00,sagittarius,english,1,False,,,46
+1380,19,f,bisexual,single,63.0,,curvy,vegetarian,,,bachelors,student,San Francisco,2012-06-29 13:49:00,aquarius,english; spanish,2,,,,95
+1381,62,m,straight,single,68.0,100000.0,fit,anything,often,no,masters,executive / management,San Francisco,2012-06-27 20:56:00,leo,english; italian; c++,3,True,True,True,32
+1382,48,f,straight,single,64.0,,thin,,rarely,no,masters,student,Oakland,2012-06-24 15:25:00,sagittarius,english,1,False,,,316
+1383,47,m,straight,single,67.0,60000.0,athletic,vegetarian,socially,no,bachelors,medicine / health,San Francisco,2012-06-29 00:52:00,capricorn,english,1,False,True,True,51
+1384,33,m,straight,single,69.0,,fit,anything,rarely,no,bachelors,computer / hardware / software,Menlo Park,2012-06-25 04:53:00,,english,1,,True,True,309
+1385,19,m,straight,single,69.0,,jacked,anything,socially,when drinking,two-year college,student,San Francisco,2012-05-03 18:53:00,libra,english; spanish,2,,,,50
+1386,21,f,straight,single,65.0,,average,vegetarian,socially,,bachelors,student,Palo Alto,2012-04-13 18:16:00,,english,1,,,,54
+1387,38,m,gay,single,72.0,,average,other,socially,no,bachelors,executive / management,Menlo Park,2012-06-20 00:23:00,aquarius,english,1,,True,False,103
+1388,27,m,straight,single,68.0,,fit,vegetarian,,,professional,medicine / health,San Francisco,2011-08-14 02:09:00,,english,1,,,,3
+1389,23,m,straight,single,72.0,,average,,socially,trying to quit,bachelors,other,San Mateo,2012-06-11 21:14:00,,english; spanish,2,False,,,45
+1390,24,m,straight,seeing someone,72.0,30000.0,full figured,anything,often,no,bachelors,artistic / musical / writer,San Rafael,2012-06-07 09:04:00,sagittarius,english,1,False,True,True,86
+1391,28,f,straight,single,66.0,,thin,vegetarian,socially,no,masters,,Oakland,2012-06-30 20:21:00,leo,english; french,2,False,True,False,285
+1392,25,f,straight,single,69.0,,fit,anything,socially,no,professional,,San Francisco,2012-06-28 19:40:00,,english,1,,True,True,173
+1393,35,f,straight,single,64.0,,average,vegetarian,socially,no,masters,science / tech / engineering,San Francisco,2012-06-24 21:30:00,gemini,english; catalan; spanish; chinese; tagalog,5,False,True,False,105
+1394,24,m,straight,single,68.0,,average,anything,often,yes,two-year college,,San Francisco,2012-06-30 20:01:00,,english; japanese,2,,True,True,153
+1395,23,m,straight,single,70.0,,fit,,socially,when drinking,bachelors,student,Oakland,2012-06-30 12:06:00,aries,english; spanish; french,3,,,,10
+1396,23,f,straight,single,68.0,,fit,anything,socially,yes,bachelors,other,San Francisco,2012-06-30 00:43:00,pisces,english; hebrew; sign language; spanish,4,False,True,True,15
+1397,60,f,straight,single,67.0,,average,vegetarian,socially,no,masters,medicine / health,Lagunitas,2012-06-30 20:44:00,libra,english; spanish,2,True,True,False,122
+1398,56,f,straight,single,67.0,,fit,anything,socially,no,masters,education / academia,San Mateo,2012-06-30 08:42:00,virgo,english,1,False,,,81
+1399,25,m,straight,single,68.0,,average,,not at all,yes,,other,San Bruno,2012-06-27 19:00:00,leo,english,1,,True,False,51
+1400,23,m,straight,single,74.0,,fit,anything,socially,when drinking,bachelors,executive / management,San Francisco,2011-11-21 19:55:00,pisces,english; spanish,2,,True,True,0
+1401,48,m,straight,single,73.0,,average,anything,socially,no,bachelors,sales / marketing / biz dev,San Francisco,2012-06-30 23:59:00,capricorn,english; spanish,2,True,True,True,82
+1402,51,m,straight,single,76.0,100000.0,athletic,anything,socially,no,two-year college,retired,Oakland,2012-06-28 19:28:00,pisces,english; german; spanish; french,4,,True,True,137
+1403,22,m,gay,single,71.0,20000.0,a little extra,anything,socially,trying to quit,two-year college,student,San Francisco,2011-08-18 15:19:00,libra,english,1,,True,False,49
+1404,20,m,bisexual,single,70.0,,curvy,anything,not at all,no,,student,San Rafael,2012-05-26 09:39:00,gemini,english; spanish,2,False,True,True,0
+1405,23,m,straight,single,74.0,,a little extra,,often,,,,Richmond,2012-03-31 15:27:00,,english,1,,,,8
+1406,27,m,straight,single,70.0,,athletic,,socially,no,bachelors,science / tech / engineering,Oakland,2012-06-30 13:06:00,sagittarius,english; german,2,,True,True,95
+1407,27,m,straight,single,72.0,,fit,anything,socially,no,bachelors,political / government,Palo Alto,2012-06-30 20:57:00,taurus,english; french; spanish; czech,4,,,,124
+1408,28,m,straight,single,67.0,,athletic,,rarely,no,phd,science / tech / engineering,Berkeley,2012-05-29 22:06:00,cancer,english,1,,,,57
+1409,23,m,straight,single,67.0,80000.0,average,anything,rarely,no,,computer / hardware / software,Berkeley,2012-02-26 10:49:00,virgo,english; japanese; lisp,3,,False,True,7
+1410,23,m,straight,single,69.0,,fit,anything,rarely,no,bachelors,student,Emeryville,2012-06-17 20:45:00,pisces,english; spanish,2,,,,48
+1411,25,f,straight,single,67.0,,athletic,anything,often,no,bachelors,rather not say,San Francisco,2012-06-26 13:52:00,,english,1,False,True,True,131
+1412,28,m,straight,single,70.0,1000000.0,fit,,socially,,masters,,Oakland,2012-06-28 20:53:00,,english; arabic,2,,True,True,18
+1413,28,m,straight,single,72.0,,fit,anything,socially,,,science / tech / engineering,San Francisco,2012-06-14 13:01:00,leo,english; hindi; spanish,3,,True,False,20
+1414,27,f,straight,single,63.0,,average,vegetarian,socially,no,bachelors,artistic / musical / writer,Burlingame,2012-06-30 00:03:00,sagittarius,english,1,False,True,True,0
+1415,30,m,straight,single,72.0,,fit,anything,socially,no,phd,science / tech / engineering,San Francisco,2012-07-01 01:20:00,leo,english; japanese; spanish,3,,True,False,215
+1416,47,m,straight,single,68.0,,thin,vegetarian,socially,no,,artistic / musical / writer,San Francisco,2012-07-01 01:17:00,,english,1,False,,,136
+1417,29,f,straight,single,70.0,,curvy,anything,socially,no,masters,banking / financial / real estate,San Francisco,2012-06-27 08:58:00,libra,english,1,False,,,40
+1418,25,f,straight,single,61.0,,average,,socially,no,,artistic / musical / writer,Oakland,2012-06-29 10:53:00,gemini,english,1,,True,True,8
+1419,25,m,straight,single,69.0,,thin,,socially,no,phd,student,San Francisco,2012-07-01 01:17:00,aries,english; spanish; french,3,False,False,True,74
+1420,28,m,straight,single,71.0,,athletic,,socially,no,bachelors,banking / financial / real estate,San Francisco,2012-06-29 17:22:00,libra,english; spanish; japanese,3,False,,,109
+1421,49,m,gay,single,73.0,,average,,socially,no,bachelors,executive / management,San Francisco,2012-06-29 17:21:00,taurus,english; italian; french,3,,True,True,0
+1422,26,m,gay,single,71.0,,,other,rarely,no,bachelors,artistic / musical / writer,Oakland,2012-06-27 08:53:00,pisces,english; french; other,3,,True,True,48
+1423,28,m,straight,single,70.0,,average,anything,socially,no,bachelors,computer / hardware / software,San Francisco,2012-07-01 02:26:00,,english; russian; c++,3,False,,,9
+1424,21,m,straight,available,71.0,,athletic,,,,,,Mill Valley,2012-06-27 15:12:00,,english,1,,,,105
+1425,32,f,gay,available,65.0,1000000.0,,,socially,no,masters,military,San Francisco,2012-05-01 19:43:00,leo,english; spanish,2,,True,True,182
+1426,47,m,straight,single,71.0,,athletic,,rarely,no,bachelors,other,Oakland,2012-06-29 13:27:00,scorpio,english; portuguese; spanish,3,,,,4
+1427,27,m,straight,single,67.0,50000.0,used up,,socially,no,masters,executive / management,Hayward,2012-06-25 07:35:00,capricorn,english,1,,,,99
+1428,37,m,straight,single,72.0,,athletic,,often,no,bachelors,computer / hardware / software,San Francisco,2012-06-30 22:14:00,libra,english; persian; spanish; japanese; c++,5,,False,True,221
+1429,40,f,straight,single,66.0,,fit,anything,socially,no,bachelors,,San Francisco,2012-06-06 21:05:00,taurus,english; spanish,2,,True,True,51
+1430,31,f,straight,single,66.0,40000.0,curvy,vegetarian,socially,no,bachelors,artistic / musical / writer,Oakland,2012-07-01 01:44:00,leo,english; spanish,2,False,True,True,236
+1431,29,m,straight,single,67.0,,athletic,other,,no,bachelors,computer / hardware / software,Burlingame,2012-06-28 20:06:00,leo,english,1,False,,,155
+1432,48,m,straight,single,68.0,,athletic,,socially,no,bachelors,artistic / musical / writer,San Francisco,2012-06-30 13:43:00,leo,english; japanese,2,False,True,False,43
+1433,22,m,straight,single,74.0,,fit,anything,socially,no,bachelors,banking / financial / real estate,San Rafael,2012-06-30 13:15:00,taurus,english; farsi; spanish,3,False,True,True,24
+1434,29,f,bisexual,single,65.0,,a little extra,anything,socially,sometimes,bachelors,clerical / administrative,San Francisco,2011-12-28 13:20:00,gemini,english; spanish,2,,,,53
+1435,26,m,straight,single,69.0,,a little extra,,socially,when drinking,bachelors,student,Daly City,2012-04-28 15:48:00,pisces,english; spanish; arabic,3,,,,12
+1436,43,m,gay,single,75.0,,thin,,socially,no,bachelors,education / academia,Oakland,2012-06-15 12:11:00,,english; spanish; german; french,4,False,,,47
+1437,25,f,straight,single,67.0,,full figured,,often,,bachelors,political / government,Berkeley,2012-06-20 23:04:00,gemini,english,1,False,True,True,24
+1438,33,f,straight,single,63.0,,athletic,,socially,no,masters,political / government,San Francisco,2012-05-27 12:54:00,pisces,english; spanish,2,,,,147
+1439,25,m,bisexual,single,72.0,70000.0,a little extra,,often,no,bachelors,computer / hardware / software,San Francisco,2012-03-14 11:52:00,libra,english; c++; spanish,3,,True,True,279
+1440,28,m,straight,single,72.0,,average,other,socially,when drinking,bachelors,,Oakland,2012-06-29 21:58:00,taurus,english,1,,False,True,167
+1441,29,m,straight,single,70.0,,average,anything,rarely,sometimes,professional,student,San Francisco,2012-06-26 01:28:00,scorpio,english; spanish; polish,3,,True,True,69
+1442,25,m,straight,single,68.0,30000.0,thin,anything,rarely,no,bachelors,artistic / musical / writer,Emeryville,2012-05-06 15:09:00,capricorn,english; spanish,2,False,True,True,34
+1443,34,m,straight,single,69.0,,fit,anything,socially,no,bachelors,rather not say,Hayward,2012-06-30 18:51:00,capricorn,english; tagalog; spanish,3,False,True,False,58
+1444,47,m,gay,single,74.0,,fit,other,rarely,no,bachelors,other,San Francisco,2012-06-30 18:58:00,aries,english; german,2,False,True,False,155
+1445,26,m,straight,seeing someone,70.0,80000.0,,,socially,no,bachelors,computer / hardware / software,San Francisco,2012-02-07 14:50:00,aries,english; c++; german,3,,,,119
+1446,36,m,gay,available,76.0,,average,,socially,no,bachelors,student,San Francisco,2012-06-29 11:34:00,pisces,english,1,,True,True,186
+1447,24,m,straight,single,70.0,,,,socially,,bachelors,,San Francisco,2012-06-26 21:34:00,,english; spanish; hebrew,3,,,,0
+1448,35,f,straight,single,63.0,,fit,,socially,no,masters,artistic / musical / writer,San Francisco,2012-06-30 14:01:00,aquarius,english; spanish,2,,True,True,52
+1449,30,f,straight,single,67.0,,thin,anything,socially,no,bachelors,hospitality / travel,Oakland,2012-03-30 17:40:00,taurus,english; spanish,2,,True,False,100
+1450,26,f,straight,single,64.0,,thin,anything,often,no,bachelors,medicine / health,Berkeley,2012-06-14 20:19:00,,english,1,False,,,0
+1451,33,m,straight,single,68.0,,athletic,,socially,,masters,other,San Francisco,2012-06-30 09:38:00,,english; korean,2,,,,19
+1452,35,f,straight,single,68.0,,athletic,vegetarian,socially,,masters,sales / marketing / biz dev,San Francisco,2012-06-29 20:38:00,sagittarius,english; spanish,2,False,True,True,118
+1453,24,m,straight,single,70.0,,used up,anything,desperately,no,,science / tech / engineering,San Mateo,2012-06-30 18:37:00,,english,1,,,,130
+1454,30,m,straight,single,67.0,50000.0,a little extra,anything,socially,no,,construction / craftsmanship,Hayward,2012-03-09 06:45:00,taurus,english; spanish,2,True,,,125
+1455,44,m,gay,single,70.0,,average,,,,bachelors,sales / marketing / biz dev,San Francisco,2012-03-25 16:24:00,leo,english; spanish,2,,True,False,14
+1456,29,m,straight,single,64.0,70000.0,fit,,not at all,yes,bachelors,construction / craftsmanship,San Francisco,2012-06-30 18:05:00,virgo,english,1,,True,True,0
+1457,55,m,gay,single,72.0,,fit,vegetarian,rarely,no,phd,medicine / health,Oakland,2012-06-29 23:30:00,leo,english,1,,False,True,493
+1458,25,f,straight,single,62.0,,thin,anything,socially,no,masters,sales / marketing / biz dev,San Francisco,2012-06-03 22:44:00,taurus,english,1,False,True,False,152
+1459,24,m,straight,single,66.0,,,,very often,yes,masters,student,San Francisco,2012-06-09 17:11:00,cancer,english; spanish; german; c++,4,,True,True,17
+1460,26,m,straight,single,72.0,50000.0,athletic,,socially,no,two-year college,construction / craftsmanship,Moraga,2012-06-26 16:45:00,pisces,english,1,False,True,False,205
+1461,35,f,straight,single,64.0,,curvy,anything,socially,no,masters,other,San Bruno,2012-06-27 16:41:00,pisces,english,1,False,True,True,488
+1462,24,m,straight,single,66.0,,skinny,,,,,,San Leandro,2011-11-28 13:08:00,,english,1,,,,0
+1463,44,f,straight,single,64.0,,average,anything,socially,no,masters,education / academia,San Francisco,2012-04-27 07:19:00,libra,english,1,,False,True,204
+1464,39,m,straight,single,68.0,,fit,vegetarian,socially,no,masters,other,Berkeley,2012-06-30 00:38:00,,english; spanish; other,3,False,True,True,136
+1465,33,f,straight,single,67.0,,average,vegetarian,socially,no,bachelors,computer / hardware / software,San Francisco,2012-03-10 16:42:00,,english; italian,2,,True,True,148
+1466,34,f,bisexual,available,69.0,,thin,anything,socially,when drinking,bachelors,medicine / health,San Francisco,2012-06-30 20:56:00,scorpio,english,1,,,,24
+1467,22,f,straight,single,64.0,,,anything,socially,,bachelors,sales / marketing / biz dev,San Francisco,2012-07-01 08:29:00,leo,english; russian; spanish,3,,,,0
+1468,32,f,bisexual,single,72.0,,thin,vegetarian,socially,no,,hospitality / travel,San Francisco,2012-06-30 14:56:00,,english,1,,,,187
+1469,25,f,gay,single,66.0,20000.0,,vegetarian,socially,no,bachelors,other,Oakland,2012-06-19 12:34:00,scorpio,english; german; portuguese; spanish,4,False,True,True,37
+1470,40,f,bisexual,available,68.0,,full figured,anything,not at all,no,masters,other,Oakland,2012-06-29 18:20:00,taurus,english; french; arabic,3,,True,True,227
+1471,28,m,straight,single,67.0,,fit,anything,socially,no,bachelors,science / tech / engineering,San Francisco,2012-05-28 16:04:00,taurus,english; spanish,2,,True,True,82
+1472,34,m,straight,single,72.0,,,,socially,no,bachelors,,San Francisco,2012-06-29 21:41:00,,english; c++; french,3,,True,True,168
+1473,22,m,straight,single,75.0,,a little extra,anything,socially,,bachelors,entertainment / media,San Francisco,2012-05-10 11:36:00,aries,english,1,,,,86
+1474,24,m,straight,single,67.0,,fit,other,rarely,no,bachelors,student,San Francisco,2012-04-20 15:11:00,virgo,english; spanish,2,,True,True,0
+1475,44,f,straight,available,64.0,,curvy,anything,socially,no,masters,computer / hardware / software,Oakland,2012-02-04 20:30:00,virgo,english; swedish; german; russian; french,5,False,True,True,77
+1476,40,m,straight,single,68.0,,athletic,vegetarian,socially,no,bachelors,science / tech / engineering,Berkeley,2012-06-29 11:28:00,leo,english,1,,True,True,95
+1477,40,f,bisexual,available,66.0,,curvy,anything,rarely,no,bachelors,student,San Leandro,2012-06-28 09:01:00,gemini,english; spanish; german,3,True,True,True,222
+1478,29,m,straight,single,64.0,,average,vegetarian,often,no,,entertainment / media,San Francisco,2012-02-18 00:34:00,capricorn,english,1,,True,True,130
+1479,51,f,straight,single,63.0,,athletic,vegetarian,rarely,no,two-year college,,Redwood City,2012-06-30 23:23:00,scorpio,english,1,False,True,True,110
+1480,29,m,gay,single,69.0,20000.0,full figured,,socially,no,masters,student,Oakland,2012-06-14 20:51:00,sagittarius,english; other; french,3,False,False,True,40
+1481,26,m,straight,single,76.0,50000.0,average,anything,socially,no,two-year college,other,Martinez,2012-06-19 23:22:00,taurus,english,1,,,,73
+1482,25,f,straight,single,68.0,,curvy,,socially,,bachelors,,San Francisco,2012-06-29 08:30:00,leo,english; spanish,2,,True,False,257
+1483,27,m,straight,single,73.0,,athletic,anything,socially,no,bachelors,sales / marketing / biz dev,Berkeley,2012-06-29 15:38:00,cancer,english,1,False,True,False,24
+1484,27,f,straight,single,67.0,20000.0,curvy,vegetarian,socially,no,phd,science / tech / engineering,Oakland,2012-06-11 22:31:00,pisces,english; french; norwegian,3,False,False,True,119
+1485,28,f,straight,single,68.0,,average,,socially,no,two-year college,medicine / health,Alameda,2011-11-21 22:32:00,aries,english,1,,True,False,0
+1486,32,m,straight,single,74.0,,fit,other,socially,sometimes,high school,hospitality / travel,San Carlos,2012-06-30 12:24:00,virgo,english; spanish,2,False,True,True,52
+1487,37,f,straight,single,64.0,,athletic,,not at all,no,bachelors,medicine / health,San Francisco,2012-06-23 20:23:00,taurus,english; french,2,False,True,True,232
+1488,22,m,straight,available,68.0,100000.0,athletic,anything,socially,no,bachelors,computer / hardware / software,Menlo Park,2012-06-16 08:14:00,aries,english,1,False,True,True,36
+1489,47,f,straight,single,65.0,,,,socially,no,bachelors,,San Mateo,2012-06-26 11:28:00,,english; french; spanish,3,,,,118
+1490,31,f,straight,single,64.0,,average,anything,often,no,bachelors,other,San Francisco,2012-06-28 16:55:00,pisces,english,1,False,True,True,111
+1491,29,m,straight,single,70.0,,fit,anything,often,yes,,other,Berkeley,2012-06-18 09:43:00,capricorn,english,1,False,True,True,114
+1492,30,m,straight,single,67.0,,fit,anything,socially,no,,,San Francisco,2012-06-26 18:03:00,pisces,english; spanish,2,False,True,True,4
+1493,36,m,straight,single,69.0,,athletic,anything,socially,no,bachelors,banking / financial / real estate,San Francisco,2012-04-30 09:12:00,leo,english; german; thai; french,4,,,,42
+1494,39,f,gay,single,62.0,,average,,socially,no,masters,computer / hardware / software,Palo Alto,2012-06-07 21:54:00,gemini,english; spanish,2,,True,False,63
+1495,56,f,straight,single,65.0,100000.0,athletic,anything,socially,no,masters,education / academia,Alameda,2012-06-30 15:03:00,capricorn,english; italian; french,3,,True,True,69
+1496,37,f,straight,single,63.0,,average,,socially,no,,law / legal services,San Francisco,2012-06-26 21:49:00,,english,1,,,,0
+1497,27,m,straight,single,70.0,,,anything,socially,sometimes,bachelors,law / legal services,Berkeley,2012-06-27 15:56:00,gemini,english,1,,True,False,152
+1498,30,m,gay,single,69.0,,average,anything,socially,no,masters,construction / craftsmanship,San Francisco,2012-06-27 09:40:00,cancer,english,1,,True,True,45
+1499,32,f,straight,single,67.0,,a little extra,,socially,no,bachelors,student,San Francisco,2012-06-22 18:30:00,aquarius,english; russian,2,False,True,True,103
+1500,32,m,straight,single,69.0,40000.0,average,anything,socially,yes,bachelors,artistic / musical / writer,Oakland,2012-03-03 19:36:00,virgo,english,1,,,,10
